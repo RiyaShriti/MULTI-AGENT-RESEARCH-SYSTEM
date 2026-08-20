@@ -3,6 +3,14 @@
 An AI-powered research system that searches the web, extracts relevant information, generates a structured research report, and evaluates the report using an AI critic.
 
 
+## Demo
+
+The Multi-Agent Research System provides an interactive Streamlit interface for conducting AI-powered research.
+
+![Application Screenshot](screenshot.png)
+
+
+
 
 ## Features
 
@@ -409,6 +417,7 @@ B.Tech CSE - AI/ML
 
 
 Interested in Artificial Intelligence, Machine Learning, and Software Development.
+
 
 
 
