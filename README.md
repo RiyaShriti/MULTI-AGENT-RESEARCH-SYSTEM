@@ -1,30 +1,30 @@
-\## Multi-Agent Research System
+﻿# Multi-Agent Research System
 
 An AI-powered research system that searches the web, extracts relevant information, generates a structured research report, and evaluates the report using an AI critic.
 
 
 
-\## Features
+## Features
 
 
 
-\- Web search using Tavily
+- Web search using Tavily
 
-\- Webpage content extraction using BeautifulSoup
+- Webpage content extraction using BeautifulSoup
 
-\- AI-powered research report generation using Google Gemini
+- AI-powered research report generation using Google Gemini
 
-\- AI critic for evaluating generated reports
+- AI critic for evaluating generated reports
 
-\- Interactive Streamlit interface
+- Interactive Streamlit interface
 
-\- Download generated reports as Markdown
+- Download generated reports as Markdown
 
-\- API keys stored securely using environment variables
+- API keys stored securely using environment variables
 
 
 
-\## Architecture
+## Architecture
 
 
 
@@ -32,39 +32,39 @@ An AI-powered research system that searches the web, extracts relevant informati
 
 User
 
-&#x20; |
+  |
 
-&#x20; v
+  v
 
 Streamlit UI
 
-&#x20; |
+  |
 
-&#x20; v
+  v
 
 Tavily Web Search
 
-&#x20; |
+  |
 
-&#x20; v
+  v
 
 Webpage Scraper
 
-&#x20; |
+  |
 
-&#x20; v
+  v
 
 Gemini Writer
 
-&#x20; |
+  |
 
-&#x20; v
+  v
 
 Gemini Critic
 
-&#x20; |
+  |
 
-&#x20; v
+  v
 
 Final Research Report
 
@@ -74,49 +74,49 @@ Final Research Report
 
 
 
-\- Python
+- Python
 
-\- Streamlit
+- Streamlit
 
-\- LangChain
+- LangChain
 
-\- LangGraph
+- LangGraph
 
-\- Google Gemini
+- Google Gemini
 
-\- Tavily
+- Tavily
 
-\- BeautifulSoup
+- BeautifulSoup
 
-\- Requests
+- Requests
 
-\- python-dotenv
-
-
-
-\## Project Highlights
+- python-dotenv
 
 
 
-\- Multi-agent AI research workflow
-
-\- Real-time web search using Tavily
-
-\- Automated webpage content extraction
-
-\- AI-generated structured research reports
-
-\- AI-based report evaluation and scoring
-
-\- Interactive Streamlit user interface
-
-\- Markdown report download
+## Project Highlights
 
 
 
+- Multi-agent AI research workflow
+
+- Real-time web search using Tavily
+
+- Automated webpage content extraction
+
+- AI-generated structured research reports
+
+- AI-based report evaluation and scoring
+
+- Interactive Streamlit user interface
+
+- Markdown report download
 
 
-\## Project Structure
+
+
+
+## Project Structure
 
 
 
@@ -126,29 +126,29 @@ multi-agent-research-system/
 
 |
 
-├── app.py              # Streamlit user interface
+â”œâ”€â”€ app.py              # Streamlit user interface
 
-├── agents.py           # AI agents and Gemini chains
+â”œâ”€â”€ agents.py           # AI agents and Gemini chains
 
-├── pipeline.py         # Main research workflow
+â”œâ”€â”€ pipeline.py         # Main research workflow
 
-├── tools.py            # Web search and scraping tools
+â”œâ”€â”€ tools.py            # Web search and scraping tools
 
-├── requirements.txt    # Project dependencies
+â”œâ”€â”€ requirements.txt    # Project dependencies
 
-├── .gitignore          # Files excluded from Git
+â”œâ”€â”€ .gitignore          # Files excluded from Git
 
-└── README.md           # Project documentation
+â””â”€â”€ README.md           # Project documentation
 
 ```
 
 
 
-\## Installation
+## Installation
 
 
 
-\### 1. Clone the repository
+### 1. Clone the repository
 
 
 
@@ -162,7 +162,7 @@ cd MULTI-AGENT-RESEARCH-SYSTEM
 
 
 
-\### 2. Create a virtual environment
+### 2. Create a virtual environment
 
 
 
@@ -174,7 +174,7 @@ python -m venv .venv
 
 
 
-\### 3. Activate the virtual environment
+### 3. Activate the virtual environment
 
 
 
@@ -190,7 +190,7 @@ For Windows PowerShell:
 
 
 
-\### 4. Install dependencies
+### 4. Install dependencies
 
 
 
@@ -204,7 +204,7 @@ pip install -r requirements.txt
 
 ````markdown
 
-\## API Keys
+## API Keys
 
 
 
@@ -222,13 +222,21 @@ GOOGLE\_API\_KEY=your\_google\_api\_key
 
 TAVILY\_API\_KEY=your\_tavily\_api\_key
 
+```
+
+
+
+Never upload your `.env` file or expose your API keys publicly.
 
 
 
 
 
 
-\## Run the Application
+
+
+
+## Run the Application
 
 
 
@@ -266,11 +274,11 @@ http://localhost:8501
 
 
 
-\## How It Works
+## How It Works
 
 
 
-\### 1. Search Agent
+### 1. Search Agent
 
 
 
@@ -278,7 +286,7 @@ The Search Agent uses Tavily to search the web for recent and relevant informati
 
 
 
-\### 2. Reader Agent
+### 2. Reader Agent
 
 
 
@@ -286,7 +294,7 @@ The Reader Agent selects a relevant URL from the search results and extracts web
 
 
 
-\### 3. Writer
+### 3. Writer
 
 
 
@@ -294,17 +302,17 @@ The Writer uses Google Gemini to combine the gathered research and generate a st
 
 
 
-\- Introduction
+- Introduction
 
-\- Key Findings
+- Key Findings
 
-\- Conclusion
+- Conclusion
 
-\- Sources
+- Sources
 
 
 
-\### 4. Critic
+### 4. Critic
 
 
 
@@ -312,19 +320,19 @@ The Critic uses Google Gemini to evaluate the generated report and provides:
 
 
 
-\- Score
+- Score
 
-\- Strengths
+- Strengths
 
-\- Areas for Improvement
+- Areas for Improvement
 
-\- One-line Verdict
-
-
+- One-line Verdict
 
 
 
-\## Example Research Topics
+
+
+## Example Research Topics
 
 
 
@@ -348,47 +356,47 @@ Impact of artificial intelligence on education
 
 
 
-\## Current Limitations
+## Current Limitations
 
 
 
-\- Some websites may block automated scraping.
+- Some websites may block automated scraping.
 
-\- Gemini API usage is subject to API quotas and rate limits.
+- Gemini API usage is subject to API quotas and rate limits.
 
-\- Research quality depends on the sources returned by the search engine.
+- Research quality depends on the sources returned by the search engine.
 
-\- JavaScript-heavy websites may not be fully accessible using the current scraper.
+- JavaScript-heavy websites may not be fully accessible using the current scraper.
 
-\- The system currently processes the research workflow sequentially.
-
-
-
-\## Future Improvements
+- The system currently processes the research workflow sequentially.
 
 
 
-\- Add automatic fallback when a webpage blocks scraping.
-
-\- Improve source validation and reliability.
-
-\- Add parallel research agents for faster processing.
-
-\- Improve citation and source handling.
-
-\- Add research history and saved reports.
-
-\- Add PDF report generation.
-
-\- Add advanced fact-checking capabilities.
-
-\- Support additional LLM providers.
-
-\- Improve the Streamlit interface and user experience.
+## Future Improvements
 
 
 
-\## Author
+- Add automatic fallback when a webpage blocks scraping.
+
+- Improve source validation and reliability.
+
+- Add parallel research agents for faster processing.
+
+- Improve citation and source handling.
+
+- Add research history and saved reports.
+
+- Add PDF report generation.
+
+- Add advanced fact-checking capabilities.
+
+- Support additional LLM providers.
+
+- Improve the Streamlit interface and user experience.
+
+
+
+## Author
 
 
 
@@ -401,6 +409,7 @@ B.Tech CSE - AI/ML
 
 
 Interested in Artificial Intelligence, Machine Learning, and Software Development.
+
 
 
 
