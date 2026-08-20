@@ -1,0 +1,51 @@
+# ==============================
+# LLM / OpenAI
+# ==============================
+openai
+langchain-openai
+
+# ==============================
+# LangChain Core
+# ==============================
+langchain
+langchain-core
+langchain-community
+
+# ==============================
+# Multi-Agent / Agent Workflow
+# ==============================
+langgraph
+langgraph-prebuilt
+
+# ==============================
+# Tavily Web Search
+# ==============================
+tavily-python
+langchain-tavily
+
+# ==============================
+# Web Scraping
+# ==============================
+beautifulsoup4
+requests
+
+# ==============================
+# Environment Variables
+# ==============================
+python-dotenv
+
+# ==============================
+# Data Validation / Structured Data
+# ==============================
+pydantic
+
+# ==============================
+# HTTP / Async Support
+# ==============================
+httpx
+aiohttp
+
+# ==============================
+# Utilities
+# ==============================
+typing-extensions
