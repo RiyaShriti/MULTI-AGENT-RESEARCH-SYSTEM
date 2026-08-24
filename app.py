@@ -1,10 +1,40 @@
 import streamlit as st
+from database import init_db, save_research, get_history, delete_research
+init_db()
 
 st.set_page_config(
     page_title="Multi-Agent Research System",
     page_icon="Research",
     layout="wide",
 )
+
+# history added
+
+st.sidebar.title("📚 Research History")
+
+history = get_history()
+
+if history:
+    for research_id, topic_name, saved_report, created_at in history:
+
+        with st.sidebar.expander(topic_name):
+            st.caption(created_at)
+
+            if st.button(
+                "View Report",
+                key=f"view_{research_id}"
+            ):
+                st.session_state["selected_report"] = saved_report
+
+            if st.button(
+                "Delete",
+                key=f"delete_{research_id}"
+            ):
+                delete_research(research_id)
+                st.rerun()
+else:
+    st.sidebar.info("No research history yet.")
+    
 
 st.title("Multi-Agent Research System")
 st.caption("Search Agent -> Reader Agent -> Writer -> Critic")
@@ -65,7 +95,20 @@ if submitted:
         st.exception(e)
 
 
+
+
 state = st.session_state.state
+
+# Show selected saved report
+if "selected_report" in st.session_state:
+    st.subheader("📚 Saved Research")
+
+    st.markdown(st.session_state["selected_report"])
+
+    if st.button("Close Saved Report"):
+        del st.session_state["selected_report"]
+        st.rerun()
+
 
 if state:
 
@@ -89,7 +132,12 @@ if state:
 
         st.markdown(
             report if report else "_No report generated._"
+
         )
+        if report:
+            if st.button("💾 Save to History"):
+                save_research(topic, report)
+                st.success("Research saved successfully!")
 
         st.download_button(
             "Download Report",
