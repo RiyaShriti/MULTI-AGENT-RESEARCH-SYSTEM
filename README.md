@@ -156,22 +156,7 @@ multi-agent-research-system/
 ## Installation
 
 
-
-### 1. Clone the repository
-
-
-
-```bash
-
-git clone https://github.com/RiyaShriti/MULTI-AGENT-RESEARCH-SYSTEM.git
-
-cd MULTI-AGENT-RESEARCH-SYSTEM
-
-```
-
-
-
-### 2. Create a virtual environment
+### 1. Create a virtual environment
 
 
 
@@ -183,7 +168,7 @@ python -m venv .venv
 
 
 
-### 3. Activate the virtual environment
+### 2. Activate the virtual environment
 
 
 
@@ -199,7 +184,7 @@ For Windows PowerShell:
 
 
 
-### 4. Install dependencies
+### 3. Install dependencies
 
 
 
