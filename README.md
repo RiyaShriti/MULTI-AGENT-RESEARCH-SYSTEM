@@ -2,6 +2,7 @@
 
 An AI-powered research system that searches the web, extracts relevant information, generates a structured research report, and evaluates the report using an AI critic.
 
+Live Demo-https://multi-agent-research-system-fvp5fusbzg2gv5vfczwqdw.streamlit.app/
 
 ## Demo
 
